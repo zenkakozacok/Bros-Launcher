@@ -11,20 +11,20 @@
 - Сборки Vanilla, Fabric, Forge и NeoForge. У каждой свои моды, миры и настройки.
 - Моды, ресурс-паки, шейдеры и готовые сборки с Modrinth.
 - Сам ставит нужную Java. Загрузку можно поставить на паузу.
-- Показывает онлайн и новости Bros-MC.
+- Скины: найти по нику или открыть свой PNG, поставить на сервер или в одиночную игру.
+- После вылета объясняет причину и умеет запускать игру без модов.
+- Русский и английский язык. Показывает онлайн и новости Bros-MC.
 
-## Чего пока нет
-- Входа через Microsoft: приложение ждёт одобрения. Сейчас играть можно с локальным ником.
-- Английского интерфейса.
+Играть можно с локальным ником: он подходит для Bros-MC и одиночной игры. На лицензионные серверы вроде Hypixel с ним не пустят.
 
 Сайт: [bros-mc.com](https://bros-mc.com)
 
 ---
 
 ## English
-Minecraft: Java Edition launcher for the **Bros-MC** server and single player. Beta, Windows 10/11, the interface is in Russian for now.
+Minecraft: Java Edition launcher for the **Bros-MC** server and single player. Beta, Windows 10/11, in English and Russian.
 
-[**Download the installer**](https://github.com/zenkakozacok/Bros-Launcher/releases). The files are not code-signed yet, so Windows SmartScreen will warn you: "More info" → "Run anyway". Checksums are in `SHA256.txt`. Microsoft sign-in is not available yet.
+[**Download the installer**](https://github.com/zenkakozacok/Bros-Launcher/releases). The files are not code-signed yet, so Windows SmartScreen will warn you: "More info" → "Run anyway". Checksums are in `SHA256.txt`. You play with a local name: it works on Bros-MC and in single player, licensed servers such as Hypixel will not let you in.
 
 ---
 
