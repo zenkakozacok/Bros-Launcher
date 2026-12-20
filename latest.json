@@ -1,12 +1,12 @@
 {
-    "version":  "0.7.0",
-    "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.7.0/BrosLauncher-0.7.0.exe",
-    "sha256":  "12610674e9941e98147e236e53d39b7bfe46eb29d7264111e587bb9e737a0f94",
-    "size":  10599936,
-    "notes":  "Английский язык, скины, простой первый запуск, безопасный старт после вылета",
+    "version":  "0.7.1",
+    "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.7.1/BrosLauncher-0.7.1.exe",
+    "sha256":  "970fa951b1fb28a604e31f62634debb7662fd56427add4618f5d04589e009a01",
+    "size":  10784256,
+    "notes":  "Крупный интерфейс на большом экране, скин одной кнопкой, обычное окно игры, память и графика подбираются сами",
     "setup":  {
-                  "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.7.0/BrosLauncher-Setup-0.7.0.exe",
-                  "sha256":  "45c75bef88ae91955069c261ca51af9342f559b8a691746f89647e8c0b84c266",
-                  "size":  3901199
+                  "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.7.1/BrosLauncher-Setup-0.7.1.exe",
+                  "sha256":  "b238294f6fd30d22d43c7761301ac31d1d34d3e9f99f4d423610a1e5857da83c",
+                  "size":  3973431
               }
 }
