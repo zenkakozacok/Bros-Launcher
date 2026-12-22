@@ -1,12 +1,12 @@
 {
-    "version":  "0.8.1",
-    "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.8.1/BrosLauncher-0.8.1.exe",
-    "sha256":  "f43881b32bcaea0baabb050af745be01a55648578a0cb743857087c2bff18ff9",
-    "size":  11090944,
-    "notes":  "Остановка игры из лаунчера с сохранением мира, иконка сборки заполняется цветом при скачивании",
+    "version":  "0.8.2",
+    "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.8.2/BrosLauncher-0.8.2.exe",
+    "sha256":  "e2f6d04d70c73e2f6bd116160c81607a9bf02198cb1cb47f65032c3ee76c91c8",
+    "size":  11164672,
+    "notes":  "Вкладка «Друзья»: зови друзей в свой мир без сервера и лицензии, сборка у друга соберётся сама",
     "setup":  {
-                  "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.8.1/BrosLauncher-0.8.1.exe",
-                  "sha256":  "f43881b32bcaea0baabb050af745be01a55648578a0cb743857087c2bff18ff9",
-                  "size":  11090944
+                  "url":  "https://github.com/zenkakozacok/Bros-Launcher/releases/download/v0.8.2/BrosLauncher-0.8.2.exe",
+                  "sha256":  "e2f6d04d70c73e2f6bd116160c81607a9bf02198cb1cb47f65032c3ee76c91c8",
+                  "size":  11164672
               }
 }
